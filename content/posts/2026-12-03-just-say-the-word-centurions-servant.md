@@ -28,8 +28,8 @@ Baca kisahnya dalam Matius 8:5-13 dan Lukas 7:1-10.
 
 Terus membaca:
 
+- [Hamba Perwira: Katakan Saja Sepatah Kata — Matthew 8:5-13](https://jonathanmccallum-id.pages.dev/2026/11/24/the-centurions-servant/)
 - [Perempuan Kanaan: Anjing pun Makan Remah-remah](https://jonathanmccallum-id.pages.dev/2026/11/24/the-canaanite-woman/)
 - [Raja yang Melayani — Dia Membasuh Kaki Mereka](https://jonathanmccallum-id.pages.dev/2026/11/24/the-servant-king/)
 - [Hamba yang Tidak Mau Mengampuni: Banyak Diampuni, Sedikit Mengampuni](https://jonathanmccallum-id.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [Orang Lumpuh Lewat Atap: Mereka Menurunkannya](https://jonathanmccallum-id.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [Orang Kusta yang Disembuhkan: Aku Mau](https://jonathanmccallum-id.pages.dev/2026/11/24/the-leper-healed/)
